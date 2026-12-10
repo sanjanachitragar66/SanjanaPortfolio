@@ -14,11 +14,11 @@
   }
 
   body {
-    font-family: var(--font-sans);
-    background-color: #f8f9fb;
-    color: #0f172a;
-    line-height: 1.6;
-  }
+  font-family: var(--font-sans);
+  background-color: #F7F1E8;
+  color: #3B2A20;
+  line-height: 1.6;
+}
 
   h1,
   h2,

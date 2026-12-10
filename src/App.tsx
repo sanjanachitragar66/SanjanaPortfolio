@@ -32,7 +32,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-[#F8F9FB] text-[#0F172A]">
+      <div className="min-h-screen bg-[#F7F1E8] text-[#3B2A20]">
         <Navbar onOpenResume={handleOpenResume} />
         <main>
           <HeroSection />

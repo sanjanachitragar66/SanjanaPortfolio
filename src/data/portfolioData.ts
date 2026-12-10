@@ -171,7 +171,9 @@ export const PROJECTS_DATA: ProjectItem[] = [
       'My First GitHub Project represents an early hands-on step into collaborative software development. It focuses on organizing project files cleanly, documenting code with clear READMEs, and tracking iterative improvements using Git commits and branches.',
     stack: ['Git', 'HTML', 'CSS', 'JavaScript'],
     githubPlaceholderUrl:
-      'https://github.com/sanjana-placeholder/my-first-github-project',
+      'https://github.com/sanjanachitragar66/smart-campus-analytics',
+  
+
     imageSrc: '/src/assets/images/project_first_github_1796376621154.jpg',
     imageAlt:
       'Minimalist studio still life of modular anodized silver cubes and an optical glass lens on a drafting surface',
